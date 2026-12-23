@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 218" width="100%" role="img" aria-label="Odak Merdiveni — 7-STEP SCIENTIFIC FOCUS &amp; BREATH INSTRUMENT">
+  <defs>
+    <linearGradient id="bg_card_odak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A14"/>
+      <stop offset="100%" stop-color="#04040A"/>
+    </linearGradient>
+    <linearGradient id="bdr_card_odak" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF">
+        <animate attributeName="stop-color" values="#00F5FF;#3B82F6;#FFD000;#00F5FF" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#3B82F6">
+        <animate attributeName="stop-color" values="#3B82F6;#FFD000;#00F5FF;#3B82F6" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#FFD000">
+        <animate attributeName="stop-color" values="#FFD000;#00F5FF;#3B82F6;#FFD000" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="aura_card_odak" cx="85%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#3B82F6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#04040A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow_card_odak" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip_card_odak">
+      <rect x="2" y="2" width="580" height="214" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_card_odak)">
+    <rect width="584" height="218" fill="url(#bg_card_odak)"/>
+    <rect width="584" height="218" fill="url(#aura_card_odak)"/>
+
+    <!-- Top Animated Holographic Energy Ribbon -->
+    <rect x="0" y="0" width="584" height="3.5" fill="url(#bdr_card_odak)"/>
+
+    <!-- Subtle Holographic Shimmer Sweep -->
+    <polygon points="-80,0 -20,0 -60,218 -120,218" fill="#FFFFFF" opacity="0.045">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="760 0" dur="6.8s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Status Pill -->
+    <rect x="22" y="18" width="92.0" height="22" rx="11" fill="#0C101B" stroke="#39FF88" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="34" cy="29" r="3.6" fill="#39FF88" filter="url(#glow_card_odak)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="45" y="33" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#39FF88">
+      LIVE DEMO
+    </text>
+
+    <!-- Title & Subtitle -->
+    <text x="22" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="0.4" fill="#F8FAFC">
+      Odak Merdiveni
+    </text>
+    <text x="22" y="94" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#00F5FF">
+      7-STEP SCIENTIFIC FOCUS &amp; BREATH INSTRUMENT
+    </text>
+
+    <!-- Description (2 clean lines, guaranteed fit inside left 410px) -->
+    <text x="22" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#CBD5E1">AMOLED Obsidian + Kündekari dial &amp; optical gaze training.</text>
+    <text x="22" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Offline PWA + FastAPI &amp; PostgreSQL with Strict CSP &amp; CI.</text>
+
+    <!-- Tech Stack Pills -->
+    <rect x="22.0" y="166" width="74.8" height="23" rx="6" fill="#0D111E" stroke="#00F5FF" stroke-opacity="0.42" stroke-width="1"/><text x="59.4" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">React 19</text><rect x="103.8" y="166" width="67.7" height="23" rx="6" fill="#0D111E" stroke="#00F5FF" stroke-opacity="0.42" stroke-width="1"/><text x="137.6" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">FastAPI</text><rect x="178.5" y="166" width="89.0" height="23" rx="6" fill="#0D111E" stroke="#00F5FF" stroke-opacity="0.42" stroke-width="1"/><text x="223.0" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">PostgreSQL</text><rect x="274.5" y="166" width="96.1" height="23" rx="6" fill="#0D111E" stroke="#00F5FF" stroke-opacity="0.42" stroke-width="1"/><text x="322.6" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">Offline PWA</text>
+
+    <!-- Bottom Right CTA -->
+    <text x="562" y="200" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.8" font-weight="700" letter-spacing="1.2" fill="#3B82F6">
+      OPEN INSTRUMENT ↗
+    </text>
+
+    <!-- Bespoke Animated Emblem (Right Side around x=498, y=94) -->
+    
+      <g>
+        <line x1="542.0" y1="92.0" x2="550.0" y2="92.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="544.3" y1="100.2" x2="549.2" y2="101.0" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="542.2" y1="108.1" x2="546.9" y2="109.8" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="536.1" y1="114.0" x2="543.0" y2="118.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="534.0" y1="122.2" x2="537.8" y2="125.4" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="528.2" y1="128.0" x2="531.4" y2="131.8" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="520.0" y1="130.1" x2="524.0" y2="137.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="514.1" y1="136.2" x2="515.8" y2="140.9" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="506.2" y1="138.3" x2="507.0" y2="143.2" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="498.0" y1="136.0" x2="498.0" y2="144.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="489.8" y1="138.3" x2="489.0" y2="143.2" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="481.9" y1="136.2" x2="480.2" y2="140.9" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="476.0" y1="130.1" x2="472.0" y2="137.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="467.8" y1="128.0" x2="464.6" y2="131.8" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="462.0" y1="122.2" x2="458.2" y2="125.4" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="459.9" y1="114.0" x2="453.0" y2="118.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="453.8" y1="108.1" x2="449.1" y2="109.8" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="451.7" y1="100.2" x2="446.8" y2="101.0" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="454.0" y1="92.0" x2="446.0" y2="92.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="451.7" y1="83.8" x2="446.8" y2="83.0" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="453.8" y1="75.9" x2="449.1" y2="74.2" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="459.9" y1="70.0" x2="453.0" y2="66.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="462.0" y1="61.8" x2="458.2" y2="58.6" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="467.8" y1="56.0" x2="464.6" y2="52.2" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="476.0" y1="53.9" x2="472.0" y2="47.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="481.9" y1="47.8" x2="480.2" y2="43.1" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="489.8" y1="45.7" x2="489.0" y2="40.8" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="498.0" y1="48.0" x2="498.0" y2="40.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="506.2" y1="45.7" x2="507.0" y2="40.8" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="514.1" y1="47.8" x2="515.8" y2="43.1" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="520.0" y1="53.9" x2="524.0" y2="47.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="528.2" y1="56.0" x2="531.4" y2="52.2" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="534.0" y1="61.8" x2="537.8" y2="58.6" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="536.1" y1="70.0" x2="543.0" y2="66.0" stroke="#38BDF8" stroke-width="1.4" opacity="0.8"/><line x1="542.2" y1="75.9" x2="546.9" y2="74.2" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/><line x1="544.3" y1="83.8" x2="549.2" y2="83.0" stroke="#38BDF8" stroke-width="0.7" opacity="0.8"/>
+        <circle cx="498" cy="92" r="52" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="90 240">
+          <animateTransform attributeName="transform" type="rotate" from="0 498 92" to="360 498 92" dur="6s" repeatCount="indefinite"/>
+        </circle>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 498 92" to="360 498 92" dur="14s" repeatCount="indefinite"/>
+          <polygon points="534.0,92.0 514.6,98.9 523.5,117.5 504.9,108.6 498.0,128.0 491.1,108.6 472.5,117.5 481.4,98.9 462.0,92.0 481.4,85.1 472.5,66.5 491.1,75.4 498.0,56.0 504.9,75.4 523.5,66.5 514.6,85.1" fill="none" stroke="#00F5FF" stroke-width="1.35"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360 498 92" to="0 498 92" dur="10s" repeatCount="indefinite"/>
+          <polygon points="526.0,92.0 510.9,97.4 517.8,111.8 503.4,104.9 498.0,120.0 492.6,104.9 478.2,111.8 485.1,97.4 470.0,92.0 485.1,86.6 478.2,72.2 492.6,79.1 498.0,64.0 503.4,79.1 517.8,72.2 510.9,86.6" fill="none" stroke="#39FF88" stroke-width="1.35"/>
+        </g>
+        <circle cx="498" cy="92" r="4.5" fill="#ECE9E2" filter="url(#glow_card_odak)"/>
+      </g>
+  </g>
+
+  <rect x="2" y="2" width="580" height="214" rx="16" fill="none" stroke="url(#bdr_card_odak)" stroke-width="1.6"/>
+</svg>

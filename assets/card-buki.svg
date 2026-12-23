@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 218" width="100%" role="img" aria-label="Buki — 3D PROCEDURAL BOTANICAL BOUQUET STUDIO">
+  <defs>
+    <linearGradient id="bg_card_buki" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A14"/>
+      <stop offset="100%" stop-color="#04040A"/>
+    </linearGradient>
+    <linearGradient id="bdr_card_buki" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF0080">
+        <animate attributeName="stop-color" values="#FF0080;#FFD000;#FFD000;#FF0080" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#FFD000">
+        <animate attributeName="stop-color" values="#FFD000;#FFD000;#FF0080;#FFD000" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#FFD000">
+        <animate attributeName="stop-color" values="#FFD000;#FF0080;#FFD000;#FFD000" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="aura_card_buki" cx="85%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#FF0080" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#FFD000" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#04040A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow_card_buki" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip_card_buki">
+      <rect x="2" y="2" width="580" height="214" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_card_buki)">
+    <rect width="584" height="218" fill="url(#bg_card_buki)"/>
+    <rect width="584" height="218" fill="url(#aura_card_buki)"/>
+
+    <!-- Top Animated Holographic Energy Ribbon -->
+    <rect x="0" y="0" width="584" height="3.5" fill="url(#bdr_card_buki)"/>
+
+    <!-- Subtle Holographic Shimmer Sweep -->
+    <polygon points="-80,0 -20,0 -60,218 -120,218" fill="#FFFFFF" opacity="0.045">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="760 0" dur="6.8s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Status Pill -->
+    <rect x="22" y="18" width="92.0" height="22" rx="11" fill="#0C101B" stroke="#39FF88" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="34" cy="29" r="3.6" fill="#39FF88" filter="url(#glow_card_buki)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="45" y="33" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#39FF88">
+      LIVE DEMO
+    </text>
+
+    <!-- Title & Subtitle -->
+    <text x="22" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="0.4" fill="#F8FAFC">
+      Buki
+    </text>
+    <text x="22" y="94" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#FF0080">
+      3D PROCEDURAL BOTANICAL BOUQUET STUDIO
+    </text>
+
+    <!-- Description (2 clean lines, guaranteed fit inside left 410px) -->
+    <text x="22" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#CBD5E1">Zero-dep 3D point-line &amp; velvet petal engine on HTML5 Canvas.</text>
+    <text x="22" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">10 botanical species, wind physics, Web Audio &amp; URL codec.</text>
+
+    <!-- Tech Stack Pills -->
+    <rect x="22.0" y="166" width="89.0" height="23" rx="6" fill="#0D111E" stroke="#FF0080" stroke-opacity="0.42" stroke-width="1"/><text x="66.5" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">TypeScript</text><rect x="118.0" y="166" width="81.9" height="23" rx="6" fill="#0D111E" stroke="#FF0080" stroke-opacity="0.42" stroke-width="1"/><text x="158.9" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">3D Canvas</text><rect x="206.9" y="166" width="81.9" height="23" rx="6" fill="#0D111E" stroke="#FF0080" stroke-opacity="0.42" stroke-width="1"/><text x="247.9" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">Web Audio</text><rect x="295.8" y="166" width="110.3" height="23" rx="6" fill="#0D111E" stroke="#FF0080" stroke-opacity="0.42" stroke-width="1"/><text x="350.9" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">Cloudflare D1</text>
+
+    <!-- Bottom Right CTA -->
+    <text x="562" y="200" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.8" font-weight="700" letter-spacing="1.2" fill="#FFD000">
+      LAUNCH STUDIO ↗
+    </text>
+
+    <!-- Bespoke Animated Emblem (Right Side around x=498, y=94) -->
+    
+      <g>
+        <circle cx="498" cy="92" r="54" fill="none" stroke="#FF0080" stroke-width="1" stroke-dasharray="4 5" opacity="0.45">
+          <animateTransform attributeName="transform" type="rotate" from="360 498 92" to="0 498 92" dur="22s" repeatCount="indefinite"/>
+        </circle>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 498 92" to="360 498 92" dur="16s" repeatCount="indefinite"/>
+          <line x1="544.0" y1="92.0" x2="508.1" y2="136.2" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="535.2" y1="103.5" x2="495.4" y2="126.3" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="515.6" y1="104.0" x2="489.5" y2="113.7" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="520.4" y1="120.1" x2="472.9" y2="123.4" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="514.7" y1="134.5" x2="460.1" y2="117.9" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="501.1" y1="133.2" x2="462.2" y2="103.0" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="492.4" y1="116.6" x2="478.7" y2="92.0" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="481.7" y1="120.3" x2="462.2" y2="81.0" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="465.1" y1="122.5" x2="460.1" y2="66.1" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="458.9" y1="110.8" x2="472.9" y2="60.6" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="469.3" y1="96.3" x2="489.5" y2="70.3" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="469.3" y1="87.7" x2="495.4" y2="57.7" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="458.9" y1="73.2" x2="508.1" y2="47.8" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="465.1" y1="61.5" x2="519.2" y2="55.3" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="481.7" y1="63.7" x2="517.9" y2="73.5" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="492.4" y1="67.4" x2="525.8" y2="78.6" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="501.1" y1="50.8" x2="541.7" y2="85.4" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="514.7" y1="49.5" x2="541.7" y2="98.6" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="520.4" y1="63.9" x2="525.8" y2="105.4" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="515.6" y1="80.0" x2="517.9" y2="110.5" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/><line x1="535.2" y1="80.5" x2="519.2" y2="128.7" stroke="#FDA4AF" stroke-width="0.65" opacity="0.48"/>
+          <circle cx="544.0" cy="92.0" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="541.7" cy="98.6" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="535.2" cy="103.5" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="525.8" cy="105.4" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="515.6" cy="104.0" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="517.9" cy="110.5" r="1.2" fill="#FDA4AF" opacity="0.92"/><circle cx="520.4" cy="120.1" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="519.2" cy="128.7" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="514.7" cy="134.5" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="508.1" cy="136.2" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="501.1" cy="133.2" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="495.4" cy="126.3" r="1.2" fill="#FDA4AF" opacity="0.92"/><circle cx="492.4" cy="116.6" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="489.5" cy="113.7" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="481.7" cy="120.3" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="472.9" cy="123.4" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="465.1" cy="122.5" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="460.1" cy="117.9" r="1.2" fill="#FDA4AF" opacity="0.92"/><circle cx="458.9" cy="110.8" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="462.2" cy="103.0" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="469.3" cy="96.3" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="478.7" cy="92.0" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="469.3" cy="87.7" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="462.2" cy="81.0" r="1.2" fill="#FDA4AF" opacity="0.92"/><circle cx="458.9" cy="73.2" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="460.1" cy="66.1" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="465.1" cy="61.5" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="472.9" cy="60.6" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="481.7" cy="63.7" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="489.5" cy="70.3" r="1.2" fill="#FDA4AF" opacity="0.92"/><circle cx="492.4" cy="67.4" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="495.4" cy="57.7" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="501.1" cy="50.8" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="508.1" cy="47.8" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="514.7" cy="49.5" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="519.2" cy="55.3" r="1.2" fill="#FDA4AF" opacity="0.92"/><circle cx="520.4" cy="63.9" r="2.0" fill="#FF0080" opacity="0.92"/><circle cx="517.9" cy="73.5" r="1.2" fill="#FFD000" opacity="0.92"/><circle cx="515.6" cy="80.0" r="2.0" fill="#FDA4AF" opacity="0.92"/><circle cx="525.8" cy="78.6" r="1.2" fill="#FF0080" opacity="0.92"/><circle cx="535.2" cy="80.5" r="2.0" fill="#FFD000" opacity="0.92"/><circle cx="541.7" cy="85.4" r="1.2" fill="#FDA4AF" opacity="0.92"/>
+        </g>
+        <circle cx="498" cy="92" r="6" fill="#FFD600" filter="url(#glow_card_buki)"/>
+      </g>
+  </g>
+
+  <rect x="2" y="2" width="580" height="214" rx="16" fill="none" stroke="url(#bdr_card_buki)" stroke-width="1.6"/>
+</svg>

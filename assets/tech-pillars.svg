@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 162" width="100%" role="img" aria-label="Core Engineering Superpowers">
+  <defs>
+        <linearGradient id="pilG_0" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#FF0080">
+            <animate attributeName="stop-color" values="#FF0080;#FFD000;#FF0080" dur="5s" repeatCount="indefinite"/>
+          </stop>
+          <stop offset="100%" stop-color="#FFD000">
+            <animate attributeName="stop-color" values="#FFD000;#FF0080;#FFD000" dur="5s" repeatCount="indefinite"/>
+          </stop>
+        </linearGradient>
+        <linearGradient id="pilG_1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#00F5FF">
+            <animate attributeName="stop-color" values="#00F5FF;#3B82F6;#00F5FF" dur="5s" repeatCount="indefinite"/>
+          </stop>
+          <stop offset="100%" stop-color="#3B82F6">
+            <animate attributeName="stop-color" values="#3B82F6;#00F5FF;#3B82F6" dur="5s" repeatCount="indefinite"/>
+          </stop>
+        </linearGradient>
+        <linearGradient id="pilG_2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#FF5500">
+            <animate attributeName="stop-color" values="#FF5500;#FBBF24;#FF5500" dur="5s" repeatCount="indefinite"/>
+          </stop>
+          <stop offset="100%" stop-color="#FBBF24">
+            <animate attributeName="stop-color" values="#FBBF24;#FF5500;#FBBF24" dur="5s" repeatCount="indefinite"/>
+          </stop>
+        </linearGradient>
+        <linearGradient id="pilG_3" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#A855F7">
+            <animate attributeName="stop-color" values="#A855F7;#39FF88;#A855F7" dur="5s" repeatCount="indefinite"/>
+          </stop>
+          <stop offset="100%" stop-color="#39FF88">
+            <animate attributeName="stop-color" values="#39FF88;#A855F7;#39FF88" dur="5s" repeatCount="indefinite"/>
+          </stop>
+        </linearGradient></defs>
+  
+        <g>
+          <rect x="12" y="10" width="282" height="142" rx="14" fill="#060710" stroke="url(#pilG_0)" stroke-width="1.4"/>
+          <rect x="30" y="10" width="246" height="3" rx="1.5" fill="url(#pilG_0)"/>
+          <text x="30" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#FF0080">01 // GRAPHICS &amp; SOUND</text>
+          <text x="30" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">3D Procedural Engines</text>
+          <text x="30" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Custom HTML5 Canvas math,</text>
+          <text x="30" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">velvet shaders &amp; Web Audio</text>
+          <circle cx="274" cy="34" r="4" fill="#FFD000">
+            <animate attributeName="opacity" values="1;0.3;1" dur="1.80s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+        <g>
+          <rect x="312" y="10" width="282" height="142" rx="14" fill="#060710" stroke="url(#pilG_1)" stroke-width="1.4"/>
+          <rect x="330" y="10" width="246" height="3" rx="1.5" fill="url(#pilG_1)"/>
+          <text x="330" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#00F5FF">02 // EDGE &amp; PRIVACY</text>
+          <text x="330" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">Zero-CDN Offline PWAs</text>
+          <text x="330" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Service Workers, Strict CSP,</text>
+          <text x="330" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">CodeQL &amp; KVKK compliance</text>
+          <circle cx="574" cy="34" r="4" fill="#3B82F6">
+            <animate attributeName="opacity" values="1;0.3;1" dur="2.15s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+        <g>
+          <rect x="612" y="10" width="282" height="142" rx="14" fill="#060710" stroke="url(#pilG_2)" stroke-width="1.4"/>
+          <rect x="630" y="10" width="246" height="3" rx="1.5" fill="url(#pilG_2)"/>
+          <text x="630" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#FF5500">03 // BACKEND &amp; APIS</text>
+          <text x="630" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">Clean Python &amp; APIs</text>
+          <text x="630" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">FastAPI, async backends,</text>
+          <text x="630" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">automation &amp; smart tooling</text>
+          <circle cx="874" cy="34" r="4" fill="#FBBF24">
+            <animate attributeName="opacity" values="1;0.3;1" dur="2.50s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+        <g>
+          <rect x="912" y="10" width="282" height="142" rx="14" fill="#060710" stroke="url(#pilG_3)" stroke-width="1.4"/>
+          <rect x="930" y="10" width="246" height="3" rx="1.5" fill="url(#pilG_3)"/>
+          <text x="930" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#A855F7">04 // GENERATIVE LAB</text>
+          <text x="930" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC">Local AI &amp; UI Craft</text>
+          <text x="930" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">ComfyUI + FLUX.1-dev local</text>
+          <text x="930" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">workflows into crisp UI</text>
+          <circle cx="1174" cy="34" r="4" fill="#39FF88">
+            <animate attributeName="opacity" values="1;0.3;1" dur="2.85s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+</svg>
