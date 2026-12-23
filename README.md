@@ -124,7 +124,7 @@
       </a>
       <br />
       <sub>
-        <b>🚀 Achievia · Education Platforms · Internal Tools</b>
+        <b>🚀 Achievia · Education &amp; Tools</b>
         &nbsp;·&nbsp;
         <a href="https://github.com/enessivil?tab=repositories">📦 All Repos</a>
       </sub>
@@ -147,17 +147,9 @@
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,php,cs,react,vite,tailwind,html,css,fastapi&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,php,cs,react,vite,tailwind,html,css,fastapi&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,php,cs,react,vite,tailwind,html,css,fastapi&theme=dark" alt="Languages & Frontend Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,php,cs,react,vite,tailwind,html,css,fastapi" alt="Languages & Frontend Stack" />
   <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,cloudflare,docker,nginx,linux,git,github,githubactions,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,cloudflare,docker,nginx,linux,git,github,githubactions,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=postgres,sqlite,cloudflare,docker,nginx,linux,git,github,githubactions,vscode&theme=dark" alt="Data, Cloud & DevOps Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,cloudflare,docker,nginx,linux,git,github,githubactions,vscode" alt="Data, Cloud & DevOps Stack" />
 </p>
 
 <br />
