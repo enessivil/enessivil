@@ -15,6 +15,9 @@
     <img src="https://img.shields.io/github/followers/enessivil?label=Followers&style=for-the-badge&color=FF4D00&labelColor=060710&logo=github&logoColor=FFD000" alt="GitHub Followers" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=enessivil&label=PROFILE%20VIEWS&color=ff0080&style=for-the-badge" alt="Profile Views" />
+  <a href="https://enessivil.github.io/server-whip-loader/">
+    <img src="https://img.shields.io/badge/⚡%20Server%20Whip-LIVE-FF6B00?style=for-the-badge&labelColor=060710" alt="Server Whip Loader Live" />
+  </a>
   <a href="https://enessivil.github.io/buki/">
     <img src="https://img.shields.io/badge/🌸%20Buki%203D-LIVE-FF0080?style=for-the-badge&labelColor=060710" alt="Buki Live" />
   </a>
@@ -108,6 +111,17 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://enessivil.github.io/server-whip-loader/">
+        <img src="./assets/card-server-whip.svg" alt="Server Whip Loader — Interactive Slow-Server Loader Engine" width="100%" />
+      </a>
+      <br />
+      <sub>
+        <a href="https://enessivil.github.io/server-whip-loader/"><b>🌐 Live Playground</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/enessivil/server-whip-loader">📦 Source Code</a>
+      </sub>
+    </td>
+    <td align="center" width="50%">
       <a href="#-project--engineering-overview">
         <img src="./assets/card-kadrocu.svg" alt="Kadrocu — 24/7 Public-Sector Career Assistant" width="100%" />
       </a>
@@ -118,13 +132,17 @@
         <a href="#-project--engineering-overview">ℹ️ What It Does ↓</a>
       </sub>
     </td>
-    <td align="center" width="50%">
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
       <a href="https://github.com/enessivil?tab=repositories">
-        <img src="./assets/card-archive.svg" alt="Achievia, Education Platforms & Internal Tools" width="100%" />
+        <img src="./assets/card-archive.svg" alt="Achievia, Education Platforms & Internal Tools" width="50%" />
       </a>
       <br />
       <sub>
-        <b>🚀 Achievia · Education &amp; Tools</b>
+        <a href="https://enessivil.github.io/bulk_certificate/"><b>🪪 Bulk Certificate Live</b></a>
+        &nbsp;·&nbsp;
+        <b>🚀 Achievia &amp; Education Platforms</b>
         &nbsp;·&nbsp;
         <a href="https://github.com/enessivil?tab=repositories">📦 All Repos</a>
       </sub>
@@ -162,11 +180,12 @@
 
 | Pillar | Overview |
 | :--- | :--- |
+| **⚡ Interactive Micro-Interactions** | Built **[Server Whip Loader](https://github.com/enessivil/server-whip-loader)** — a zero-dependency Shadow DOM Web Component &amp; React wrapper featuring progressive slow-server apology, 3 custom-animated interactive modes (`whip`, `kick`, `coffee`), synthesized Web Audio FX, and DDoS-safe rate-limited real retry. |
 | **🌸 Procedural 3D &amp; Audio** | Built **Buki**'s custom depth-sorted 3D point-line &amp; velvet petal renderer on pure HTML5 2D Canvas (10 botanical species, wind physics, algorithmic Web Audio synth, stateless URL compression + Cloudflare D1 hybrid). |
 | **🛡️ Zero-CDN Privacy-First PWAs** | **Odak Merdiveni** &amp; **KurtarBeni v4** ship self-hosted WOFF2 fonts, strict `Content-Security-Policy` (`default-src 'self'`), zero third-party trackers/cookies, CodeQL security scanning, and 100% airplane-mode offline capability. |
 | **🤖 Kadrocu (Public-Sector Career Assistant)** | 24/7 career announcement assistant that follows official public-sector openings, filters listings to match each user's qualifications, clearly explains why a position fits, and sends timely deadline reminders. |
 | **🎨 Local GenAI → Production UI** | Using local **ComfyUI + FLUX.1-dev** workflows to prototype kinetic **Liquid Glass** design concepts (such as **Yazboz v2**'s 3D optical score orbs) and translating them into crisp, zero-bloat code. |
-| **🎓 Web Platforms &amp; Internal Tools** | **Achievia** (mobile productivity &amp; personal development), modern web-based education platforms, **Certificate &amp; Badge Generator**, and custom internal automation tools. |
+| **🎓 Web Platforms &amp; Internal Tools** | **Achievia** (mobile productivity &amp; personal development), modern web-based education platforms, **[Bulk Certificate Generator](https://enessivil.github.io/bulk_certificate/)**, and custom PHP/JSON CMS portals. |
 
 </details>
 
