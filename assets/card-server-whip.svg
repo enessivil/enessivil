@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 218" width="100%" role="img" aria-label="Server Whip Loader — INTERACTIVE SLOW-SERVER LOADER ENGINE">
+  <defs>
+    <linearGradient id="bg_card_whip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A14"/>
+      <stop offset="100%" stop-color="#04040A"/>
+    </linearGradient>
+    <linearGradient id="bdr_card_whip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D00">
+        <animate attributeName="stop-color" values="#FF4D00;#FFD000;#FF0080;#FF4D00" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#FFD000">
+        <animate attributeName="stop-color" values="#FFD000;#FF0080;#FF4D00;#FFD000" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#FF0080">
+        <animate attributeName="stop-color" values="#FF0080;#FF4D00;#FFD000;#FF0080" dur="5.2s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="aura_card_whip" cx="85%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#FF4D00" stop-opacity="0.26"/>
+      <stop offset="58%" stop-color="#FFD000" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#04040A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow_card_whip" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip_card_whip">
+      <rect x="2" y="2" width="580" height="214" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_card_whip)">
+    <rect width="584" height="218" fill="url(#bg_card_whip)"/>
+    <rect width="584" height="218" fill="url(#aura_card_whip)"/>
+
+    <!-- Top Animated Holographic Energy Ribbon -->
+    <rect x="0" y="0" width="584" height="3.5" fill="url(#bdr_card_whip)"/>
+
+    <!-- Subtle Holographic Shimmer Sweep -->
+    <polygon points="-80,0 -20,0 -60,218 -120,218" fill="#FFFFFF" opacity="0.045">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="760 0" dur="6.8s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Status Pill -->
+    <rect x="22" y="18" width="92.0" height="22" rx="11" fill="#0C101B" stroke="#39FF88" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="34" cy="29" r="3.6" fill="#39FF88" filter="url(#glow_card_whip)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="45" y="33" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#39FF88">
+      LIVE DEMO
+    </text>
+
+    <!-- Title & Subtitle -->
+    <text x="22" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="0.4" fill="#F8FAFC">
+      Server Whip Loader
+    </text>
+    <text x="22" y="94" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#FF6B00">
+      INTERACTIVE SLOW-SERVER LOADER ENGINE
+    </text>
+
+    <!-- Description (2 clean lines inside left 410px) -->
+    <text x="22" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#CBD5E1">Zero-dep Web Component &amp; React wrapper with whip, kick &amp; coffee.</text>
+    <text x="22" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">Progressive apology, Web Audio synth &amp; DDoS-safe rate-limited retry.</text>
+
+    <!-- Tech Stack Pills -->
+    <rect x="22.0" y="166" width="104.0" height="23" rx="6" fill="#0D111E" stroke="#FF6B00" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="74.0" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">Web Component</text>
+
+    <rect x="133.0" y="166" width="58.0" height="23" rx="6" fill="#0D111E" stroke="#FF6B00" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="162.0" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">React</text>
+
+    <rect x="198.0" y="166" width="82.0" height="23" rx="6" fill="#0D111E" stroke="#FF6B00" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="239.0" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">Web Audio</text>
+
+    <rect x="287.0" y="166" width="76.0" height="23" rx="6" fill="#0D111E" stroke="#FF6B00" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="325.0" y="181" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="600" fill="#CBD5E1">Zero-Dep</text>
+
+    <!-- Bottom Right CTA -->
+    <text x="562" y="200" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.8" font-weight="700" letter-spacing="1.2" fill="#FFD000">
+      WHIP SERVER ↗
+    </text>
+
+    <!-- Bespoke Animated Server + Neon Whip Emblem (Right Side around x=498, y=92) -->
+    <g>
+      <circle cx="498" cy="92" r="54" fill="none" stroke="#FF4D00" stroke-width="1" stroke-dasharray="4 5" opacity="0.48">
+        <animateTransform attributeName="transform" type="rotate" from="0 498 92" to="360 498 92" dur="22s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Mini Server Tower (subtle recoil pulse) -->
+      <g transform="translate(486, 94)">
+        <animateTransform attributeName="transform" type="translate" values="486 94;483 93;486 94;486 94" keyTimes="0;0.15;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+        <!-- Antenna -->
+        <line x1="0" y1="-32" x2="0" y2="-43" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="0" cy="-45" r="4.2" fill="#FF4D00" filter="url(#glow_card_whip)">
+          <animate attributeName="opacity" values="1;0.35;1" dur="1.1s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Chassis -->
+        <rect x="-24" y="-32" width="48" height="64" rx="8" fill="#131929" stroke="#FF6B00" stroke-opacity="0.78" stroke-width="1.6"/>
+        <!-- Screen Faceplate -->
+        <rect x="-18" y="-25" width="36" height="24" rx="4" fill="#040711" stroke="#334155" stroke-width="1"/>
+        <!-- Wincing eyes > < -->
+        <path d="M -12 -17 L -5 -13.5 L -12 -10" fill="none" stroke="#00F5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 12 -17 L 5 -13.5 L 12 -10" fill="none" stroke="#00F5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Shouting mouth -->
+        <ellipse cx="0" cy="-5" rx="4.5" ry="2.6" fill="#FF0080"/>
+        <!-- Rack LEDs -->
+        <rect x="-18" y="4" width="36" height="8" rx="2.5" fill="#0B1020"/>
+        <circle cx="-10" cy="8" r="2" fill="#39FF88">
+          <animate attributeName="opacity" values="1;0.2;1" dur="0.7s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="-2" cy="8" r="2" fill="#FFD000">
+          <animate attributeName="opacity" values="0.2;1;0.2" dur="0.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="6" cy="8" r="2" fill="#FF4D00">
+          <animate attributeName="opacity" values="1;0.25;1" dur="0.4s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Vent lines -->
+        <line x1="-15" y1="18" x2="15" y2="18" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="-15" y1="23" x2="15" y2="23" stroke="#FF4D00" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- Neon Whip Arc + Impact Spark -->
+      <path d="M 548 118 C 538 78, 526 108, 513 88" fill="none" stroke="#FFD000" stroke-width="2.4" stroke-linecap="round" filter="url(#glow_card_whip)"/>
+      <circle cx="513" cy="88" r="5" fill="#FFD000" filter="url(#glow_card_whip)">
+        <animate attributeName="r" values="3;7;3;3" keyTimes="0;0.15;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.4;1;0.3;0.4" keyTimes="0;0.15;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="580" height="214" rx="16" fill="none" stroke="url(#bdr_card_whip)" stroke-width="1.6"/>
+</svg>
